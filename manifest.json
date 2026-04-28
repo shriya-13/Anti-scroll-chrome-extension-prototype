@@ -1,0 +1,14 @@
+{
+    "manifest_version": 3,
+    "name": "Mind Reset",
+    "version": "1.0",
+    "description": "Interrupt scrolling with recall + meditation.",
+    "permissions": ["activeTab", "scripting"],
+    "content_scripts": [
+      {
+        "matches": ["*://*.instagram.com/*"],
+        "js": ["content.js"],
+        "css": ["styles.css"]
+      }
+    ]
+  }

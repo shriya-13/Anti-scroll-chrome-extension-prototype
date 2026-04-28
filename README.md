@@ -20,7 +20,7 @@ A Chrome extension that interrupts passive scrolling and restores attention thro
 2. After a threshold → blur effect  
 3. Recall phase (what did you actually see?)  
 4. Guided meditation reset  
-5. Back to feed — but now you're ready to switch back to your work/studies with an active brain.
+5. Back to feed; but now you're ready to switch back to your work/studies with an active brain.
 
 ---
 

@@ -26,9 +26,9 @@ A Chrome extension that interrupts passive scrolling and restores attention thro
 
 ## 🖼️ Screenshots
 
-![Overlay](./screenshots/overlay.png)
-![Recall](./screenshots/recall.png)
-![Meditation](./screenshots/meditation.png)
+![Overlay](./overlay.png)
+![Recall](./recall.png)
+![Meditation](./meditation.png)
 
 ---
 
